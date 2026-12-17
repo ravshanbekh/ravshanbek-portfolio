@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elektromobil katalogi — $25 000 gacha</title>
+<meta name="description" content="O'zbekistonda $25 000 gacha 100% elektromobillar: katalog, taqqoslash va rassrochka kalkulyatori">
+<meta name="theme-color" content="#0f766e">
+<style>
+:root{--b:#0f766e;--bg:#f4f6f8;--t:#1f2937;--m:#6b7280}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--t);font-size:15px;padding-bottom:70px}
+header{background:var(--b);color:#fff;padding:12px 14px}header h1{margin:0;font-size:18px}header small{opacity:.85}
+nav{display:flex;gap:6px;padding:8px 10px;background:#fff;position:sticky;top:0;z-index:5;overflow-x:auto;border-bottom:1px solid #e5e7eb}
+button{font:inherit;border:1px solid #d1d5db;background:#fff;border-radius:999px;padding:7px 12px;cursor:pointer;white-space:nowrap;color:var(--t)}
+button.on{background:var(--b);color:#fff;border-color:var(--b)}
+.w{max-width:1100px;margin:auto;padding:10px}.p{background:#fff;border-radius:12px;padding:12px;margin-bottom:10px;box-shadow:0 1px 3px #0001}
+.r{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}.r>div{flex:1;min-width:140px}
+label{font-size:13px;color:var(--m)}select,input{font:inherit;padding:7px;border:1px solid #d1d5db;border-radius:8px;width:100%;background:#fff;color:var(--t)}
+input[type=checkbox]{width:auto}input[type=range]{padding:0}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:10px}
+.c{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 1px 3px #0002;display:flex;flex-direction:column}
+.ph{height:130px;background:linear-gradient(135deg,#0f766e,#22d3ee);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;text-align:center;padding:8px}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tg{position:absolute;top:8px;left:8px;padding:3px 8px;border-radius:6px;font-size:12px;font-weight:700;background:#fff;color:var(--b)}.tg.bu{background:#f59e0b;color:#fff}
+.ph a{position:absolute;bottom:8px;right:8px;background:#0008;color:#fff;font-size:12px;padding:4px 8px;border-radius:6px;text-decoration:none}
+.cb{padding:10px 12px;flex:1}.cb h3{margin:0 0 4px;font-size:16px}.pr{font-size:18px;font-weight:700;color:var(--b)}
+.mu{color:var(--m);font-size:12px}.kv{display:grid;grid-template-columns:1fr 1fr;gap:3px 8px;font-size:13px;margin:8px 0}
+.wa{background:#fef3c7;color:#92400e;border-radius:8px;padding:6px 8px;font-size:12px;margin-top:4px}.ok{background:#d1fae5;color:#065f46;border-radius:8px;padding:6px 8px;font-size:12px;margin-top:4px}
+.ac{display:flex;gap:6px;padding:0 12px 12px}.ac button{flex:1;border-radius:8px;font-size:13px;white-space:normal}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{border-bottom:1px solid #e5e7eb;padding:6px;text-align:left;vertical-align:top;min-width:110px}
+.rs{display:grid;grid-template-columns:1fr 1fr;gap:8px}.rs div{background:#f0fdfa;border-radius:8px;padding:8px;font-size:12px}.rs b{display:block;font-size:15px;color:var(--t)}
+.h{display:none}@media(min-width:800px){.rs{grid-template-columns:repeat(3,1fr)}}
+#info a{color:var(--b)}
+</style></head><body>
+<header><h1>⚡ Elektromobillar — $25 000 gacha</h1><small>Faqat 100% EV. Narxlar taxminiy, holat: 17.12.2026. Kurs: MB, 16.12.2026.</small></header>
+<nav id="nv"><button class="on" data-v="kat">Katalog</button><button data-v="cmp">Taqqoslash (<span id="cc">0</span>)</button><button data-v="calc">Kalkulyator</button><button data-v="info">Eslatma</button></nav>
+<div class="w">
+<section id="kat"><div class="p">
+<div class="r" id="tb"><button class="on" data-s="all">Barchasi</button><button data-s="new">Faqat Yangi</button><button data-s="bu">Faqat B/U</button></div>
+<label>Narx: $10 000 — $<span id="pv">25 000</span></label><input type="range" id="pm" min="10000" max="25000" step="500" value="25000">
+<div class="r"><div><label>Minimal masofa (CLTC)</label><select id="rg"><option value="0">Barchasi</option><option value="400">400+ km</option><option value="500">500+ km</option></select></div>
+<div><label>Kuzov turi</label><select id="bd"><option value="">Barchasi</option><option>Krossover</option><option>Sedan</option><option>Xetchbek</option></select></div>
+<div><label>Saralash</label><select id="so"><option value="p">Arzonidan qimmatiga</option><option value="r">Eng uzoq yuradigani</option><option value="v">Narx/masofa nisbati eng zo'ri</option></select></div></div>
+<div class="r"><label><input type="checkbox" id="f0"> Faqat 0% rassrochkasi borlar</label><label><input type="checkbox" id="fw"> Faqat rasmiy kafolatli</label></div>
+<div class="mu" id="ct"></div></div><div class="g" id="gr"></div></section>
+<section id="cmp" class="h"><div class="p"><div class="mu">2–3 ta mashinani katalogdan tanlang. Oylik to'lov: 30% boshlang'ich, 36 oy.</div><div id="ct2" style="overflow-x:auto"></div></div></section>
+<section id="calc" class="h"><div class="p">
+<label>Avtomobil (katalogdan yoki qo'lda)</label><select id="car"></select>
+<div class="r"><div><label>Narx, USD</label><input id="cp" type="number" inputmode="decimal" value="19373"></div><div><label>1 USD = so'm</label><input id="rt" type="number" inputmode="decimal" value="12213"></div></div>
+<label>Moliyalashtirish turi</label><div class="r" id="ft"></div>
+<div id="aw"><label id="al">Yillik foiz stavkasi, %</label><input id="ar" type="number" inputmode="decimal" step="0.1" value="23"></div>
+<div class="mu" id="fn"></div>
+<label>Boshlang'ich to'lov</label><div class="r" id="dp"></div><input id="ds" type="number" inputmode="numeric" placeholder="yoki aniq summa, so'm">
+<label>Muddat</label><div class="r" id="tm"></div>
+<label>Qo'shimcha xarajatlar (so'm)</label>
+<div class="r"><div><label><input type="checkbox" id="xg" checked> GAI rasmiylashtiruvi</label><input id="vg" type="number" inputmode="numeric" value="2508000"></div>
+<div><label><input type="checkbox" id="xo" checked> OSAGO (yillik)</label><input id="vo" type="number" inputmode="numeric" value="192000"></div></div>
+<div class="r"><div><label><input type="checkbox" id="xk"> KASKO, narxning %</label><input id="vk" type="number" inputmode="decimal" step="0.1" value="1.5"></div>
+<div><label><input type="checkbox" id="xn"> Notarius / oldi-sotdi (B/U)</label><input id="vn" type="number" inputmode="numeric" value="1452000"></div></div>
+</div><div class="p"><div class="rs" id="rs"></div><div class="mu" id="rn" style="margin-top:8px"></div></div></section>
+<section id="info" class="h"><div class="p" style="font-size:14px">
+<p><b>Narxlar</b> — rasmiy dilerlar (BYD, Geely), OLX.uz, Avtoelon.uz, birbir.uz, a-bozor.uz e'lonlari asosida; har kartochkada manba va sana bor. B/U narx — e'londagi so'ralgan narx, savdolashuv mumkin.</p>
+<p><b>Real masofa</b> — taxmin: yoz = CLTC×0,75; qish = CLTC×0,60 (LFP) yoki ×0,65 (NMC).</p>
+<p><b>0%</b>: BYD e2 — Ipoteka Bank (25%→12 oy, 50%→24 oy, 60%→30 oy); Geely EX2 — ApexBank, 25–70% boshlang'ich, 60 oygacha. <b>Bank</b>: elektromobil krediti 23–27%, B/U 21–25%. <b>Halol nasiya</b>: BYD/Taiba — 15,9% yillik ustama, 30%+, 48 oygacha.</p>
+<p><b>GAI</b>: yangi EV — 2 508 000 so'm; B/U qayta ro'yxat — 1 892 000 so'm. <b>OSAGO</b>: Toshkent 192 000 / cheklovsiz 384 000 so'm. <b>KASKO</b> — taxmin.</p>
+<p><b>Import</b>: EV boji 0%, QQS 12%, utilizatsiya 120 BHM (3 yoshgacha) / 210 BHM (eski); BHM = 440 000 so'm.</p>
+<p><b>Asosiy manbalar:</b> <a href="https://www.autostrada.uz/byd-muddatli-tolov/" target="_blank" rel="noopener">autostrada.uz (BYD 0%)</a> · <a href="https://geelyauto.uz/uz/models/geely-ex2" target="_blank" rel="noopener">geelyauto.uz</a> · <a href="https://byd-astanamotors.uz/ru/owners/warranty/" target="_blank" rel="noopener">BYD kafolati</a> · <a href="https://bank.uz/uz/credit/avtokredit-na-elektromobili-i-gibridy" target="_blank" rel="noopener">bank.uz</a> · <a href="https://www.autostrada.uz/byd-halol-nasiya/" target="_blank" rel="noopener">Halol nasiya</a> · <a href="https://advice.adliya.uz/oz/document/3998" target="_blank" rel="noopener">GAI to'lovlari</a> · <a href="https://hbr.uz/maqola/avtomobil-rasmiylashtirish-narxi" target="_blank" rel="noopener">Bojxona</a></p>
+<p class="mu">Hisob-kitoblar taxminiy. Yakuniy shartlarni bank yoki salon shartnomasida tekshiring.</p></div></section>
+</div>
+<script>
+const $=i=>document.getElementById(i);
+const FN={z:"0% Rasmiy rassrochka",b:"Bank avtokrediti",n:"Xususiy nasiya / Arenda-vikup",u:"B/U avtokredit / nasiya"};
+const BYDW="6 yil/150 000 km; batareya 8 yil/200 000 km (shaxsiy foydalanish)";
+const C=[
+{n:"BYD Seagull 405 Flying",s:"new",st:"Yangi (Rasmiy diler)",lo:17056,hi:17056,b:"Xetchbek",k:"38,9",c:"Blade LFP",r:405,fc:"~35 daq (taxmin)",ow:1,w:BYDW,f:"bn",src:"BYD dilerlari, 208,3 mln so'm (04.12.2026)",l:"",q:"byd seagull"},
+{n:"BYD e2 405 Luxe",s:"new",st:"Yangi (Rasmiy diler)",lo:19373,hi:19373,b:"Xetchbek",k:"44,9",c:"Blade LFP",r:405,fc:"30 daq",ow:1,w:BYDW,f:"zbn",src:"BYD dilerlari, 236,6 mln so'm (04.12.2026); 0% Ipoteka Bank (10.12.2026)",l:"https://byd-astanamotors.uz/e2",q:"byd e2"},
+{n:"Geely EX2 Max",s:"new",st:"Yangi (Rasmiy diler)",lo:19373,hi:19373,b:"Xetchbek",k:"39,4",c:"LFP",r:410,fc:"25 daq",ow:1,w:"6 yil/150 000 km; batareya 8 yil/150 000 km",f:"zb",src:"geelyauto.uz, 236,6 mln so'm (31.12.2026 gacha)",l:"https://geelyauto.uz/uz/models/geely-ex2",q:"geely ex2"},
+{n:"BYD Yuan Up EV 401",s:"new",st:"Yangi (Rasmiy diler)",lo:21837,hi:21837,b:"Krossover",k:"45,1",c:"Blade LFP",r:401,fc:"~30 daq (taxmin)",ow:1,w:BYDW,f:"bn",src:"BYD dilerlari, 266,7 mln so'm (04.12.2026); navbat ~3 oy",l:"",q:"byd yuan up"},
+{n:"Leapmotor T03",s:"new",st:"Yangi (Xususiy salon)",lo:10000,hi:11630,b:"Xetchbek",k:"36,5",c:"Litiy-ion",r:403,fc:"~40 daq (taxmin)",ow:0,w:"",f:"n",src:"OLX.uz e'lonlari (2025-dek – 2026-sen)",l:"",q:"leapmotor t03"},
+{n:"Dongfeng Nammi 06 Ultra 471",s:"new",st:"Yangi (diler e'loni)",lo:18170,hi:22930,b:"Krossover",k:"dilerda aniqlang",c:"LFP",r:471,fc:"aniqlanmagan",ow:0,w:"",f:"nb",src:"OLX.uz (okt–noy 2026); e'londa 'diler kafolati'",l:"",q:"nammi 06"},
+{n:"Deepal S05 EV 520",s:"new",st:"Yangi (Xususiy salon)",lo:23500,hi:25500,b:"Krossover",k:"~56",c:"LFP",r:520,fc:"~25 daq (taxmin)",ow:0,w:"",f:"n",src:"a-bozor.uz (10.12.2026)",l:"",q:"deepal s05"},
+{n:"BYD Yuan Plus (Atto 3) 510",s:"new",st:"Yangi (Xususiy salon)",lo:20600,hi:23600,b:"Krossover",k:"60,5",c:"Blade LFP",r:510,fc:"~30 daq (taxmin)",ow:0,w:"",f:"n",src:"birbir.uz (okt 2026)",l:"",q:"byd yuan plus"},
+{n:"BYD Qin Plus EV 510",s:"new",st:"Yangi (Xususiy salon)",lo:18800,hi:23900,b:"Sedan",k:"57,6",c:"Blade LFP",r:510,fc:"~30 daq (taxmin)",ow:0,w:"",f:"n",src:"OLX.uz (iyun–okt 2026)",l:"",q:"byd qin plus"},
+{n:"GAC Aion Y Plus 510",s:"new",st:"Yangi (Xususiy salon)",lo:19700,hi:21250,b:"Krossover",k:"~64",c:"LFP",r:510,fc:"~30 daq (taxmin)",ow:0,w:"",f:"n",src:"OLX.uz (mart–iyul 2026)",l:"",q:"aion y plus"},
+{n:"BYD Song Plus EV",s:"bu",st:"B/U (2022–2023, ~26 000 km+)",lo:23800,hi:25000,b:"Krossover",k:"71,7–87",c:"Blade LFP",r:505,fc:"~30 daq (taxmin)",ow:0,w:"",f:"un",src:"Avtoelon.uz (Samarqand/Toshkent)",l:"",q:"byd song plus ev"},
+{n:"BYD Yuan Plus (Atto 3)",s:"bu",st:"B/U (2023–2024, 42–58 ming km)",lo:19500,hi:22600,b:"Krossover",k:"60,5",c:"Blade LFP",r:510,fc:"~30 daq (taxmin)",ow:0,w:"",f:"un",src:"Avtoelon.uz, OLX.uz (okt 2026)",l:"",q:"byd yuan plus"},
+{n:"BYD Qin Plus EV",s:"bu",st:"B/U (2023–2024, 29–64 ming km)",lo:17200,hi:24000,b:"Sedan",k:"57,6",c:"Blade LFP",r:510,fc:"~30 daq (taxmin)",ow:0,w:"",f:"un",src:"OLX.uz (may 2026), Avtoelon.uz",l:"",q:"byd qin plus"},
+{n:"BYD Yuan Up EV",s:"bu",st:"B/U (2025, 15–68 ming km)",lo:19550,hi:19940,b:"Krossover",k:"45,1",c:"Blade LFP",r:401,fc:"~30 daq (taxmin)",ow:0,w:"",f:"un",src:"OLX.uz (okt 2026)",l:"",q:"byd yuan up"},
+{n:"Honda e:NS1",s:"bu",st:"B/U (2022–2023, 11–55 ming km)",lo:15900,hi:18200,b:"Krossover",k:"53,6 / 68,8",c:"NMC",r:510,fc:"~40 daq (taxmin)",ow:0,w:"",f:"un",src:"auto.uz, a-bozor.uz",l:"",q:"honda ens1"},
+{n:"GAC Aion Y Plus",s:"bu",st:"B/U (2024, 41 000 km)",lo:17770,hi:17770,b:"Krossover",k:"~64",c:"LFP",r:510,fc:"~30 daq (taxmin)",ow:0,w:"",f:"un",src:"OLX.uz (mart 2026)",l:"",q:"aion y plus"},
+{n:"VW ID.4 Crozz Pure+/Prime",s:"bu",st:"B/U (2021–2022, ~35 000 km)",lo:18000,hi:25000,b:"Krossover",k:"84,8",c:"NMC",r:555,fc:"~35 daq (taxmin)",ow:0,w:"",f:"un",src:"OLX.uz (sen 2026), birbir.uz (may 2026)",l:"",q:"volkswagen id4"},
+{n:"Leapmotor C11 EV 510",s:"bu",st:"B/U (2023–2025)",lo:19280,hi:20160,b:"Krossover",k:"~78",c:"Litiy-ion",r:510,fc:"~35 daq (taxmin)",ow:0,w:"",f:"un",src:"OLX.uz (apr 2026)",l:"",q:"leapmotor c11"},
+{n:"Chery (Aiqar) eQ7",s:"bu",st:"B/U (2024–2025, 10–125 ming km)",lo:18310,hi:24610,b:"Krossover",k:"~67",c:"LFP",r:512,fc:"~30 daq (taxmin)",ow:0,w:"",f:"un",src:"OLX.uz (sen–noy 2026)",l:"",q:"aiqar eq7"},
+{n:"Zeekr X (1 motor)",s:"bu",st:"B/U (2023, ~59 000 km)",lo:23000,hi:25500,b:"Krossover",k:"66",c:"NMC",r:560,fc:"~30 daq (taxmin)",ow:0,w:"",f:"un",src:"Avtoelon.uz (sana noaniq), OLX.uz (2026)",l:"",q:"zeekr x"},
+{n:"Leapmotor T03",s:"bu",st:"B/U (2022–2023, deyarli yurilmagan)",lo:11510,hi:11610,b:"Xetchbek",k:"36,5",c:"Litiy-ion",r:403,fc:"~40 daq (taxmin)",ow:0,w:"",f:"n",src:"OLX.uz (sen 2026)",l:"",q:"leapmotor t03"},
+{n:"BYD Dolphin",s:"bu",st:"B/U (2023–2025)",lo:19500,hi:19500,b:"Xetchbek",k:"44,9",c:"Blade LFP",r:420,fc:"~30 daq (taxmin)",ow:0,w:"",f:"un",src:"uzavtonarx.uz (2026, ishonch past)",l:"",q:"byd dolphin"}];
+C.forEach((x,i)=>x.id=i);
+let S="all",CMP=[],FT="b",DP=30,DM="p",TM=36;
+const R=()=>+$("rt").value||12213,mid=x=>(x.lo+x.hi)/2;
+const U=v=>"$"+Math.round(v).toLocaleString("en-US"),Z=v=>Math.round(v).toLocaleString("ru-RU")+" so'm";
+const real=x=>[Math.round(x.r*.75),Math.round(x.r*(x.c.includes("NMC")?.65:.6))];
+const pr=x=>x.lo==x.hi?U(x.lo):U(x.lo)+"–"+U(x.hi);
+const prz=x=>x.lo==x.hi?(x.lo*R()/1e6).toFixed(1)+" mln so'm":(x.lo*R()/1e6).toFixed(0)+"–"+(x.hi*R()/1e6).toFixed(0)+" mln so'm";
+const lk=x=>x.l||("https://www.olx.uz/transport/legkovye-avtomobili/q-"+encodeURIComponent(x.q)+"/");
+function card(x){const [y,w]=real(x);
+return `<div class="c"><div class="ph">${x.im?`<img src="${x.im}" alt="" onerror="this.remove()">`:""}<span class="tg ${x.s=="bu"?"bu":""}">${x.s=="bu"?"B/U":"YANGI"}</span><div style="font-size:34px">🚗</div><b>${x.n}</b><a href="${lk(x)}" target="_blank" rel="noopener">Rasmlarni ko'rish ↗</a></div>
+<div class="cb"><h3>${x.n}</h3><div class="mu">${x.st} · ${x.b}</div><div class="pr">${pr(x)}</div><div class="mu">≈ ${prz(x)}</div>
+<div class="kv"><span>Batareya</span><b>${x.k} kVt·soat, ${x.c}</b><span>CLTC</span><b>${x.r} km</b><span>Real yoz / qish</span><b>${y} / ${w} km</b><span>Tez zaryad 30–80%</span><b>${x.fc}</b></div>
+${x.ow?`<div class="ok">✔ Rasmiy kafolat: ${x.w}</div>`:`<div class="wa">⚠ Rasmiy zavod kafolati yo'q. B/U yoki xususiy importda SOH ≥ 90% ni skaner bilan tekshiring, VIN bo'yicha tarixni so'rang.</div>`}
+<div class="mu" style="margin-top:6px">💳 ${x.f.split("").map(k=>FN[k]).join(" · ")}</div><div class="mu">Manba: ${x.src}</div></div>
+<div class="ac"><button onclick="toCalc(${x.id})">Kalkulyatorda hisoblash</button><button onclick="tg(${x.id})" class="${CMP.includes(x.id)?"on":""}">${CMP.includes(x.id)?"✓ Taqqoslashda":"Taqqoslashga qo'shish"}</button></div></div>`}
+function list(){const pm=+$("pm").value,rg=+$("rg").value,bd=$("bd").value,so=$("so").value;$("pv").textContent=pm.toLocaleString("ru-RU");
+let a=C.filter(x=>(S=="all"||x.s==S)&&x.lo<=pm&&x.r>=rg&&(!bd||x.b==bd)&&(!$("f0").checked||x.f.includes("z"))&&(!$("fw").checked||x.ow));
+a.sort((p,q)=>so=="p"?mid(p)-mid(q):so=="r"?q.r-p.r:mid(p)/p.r-mid(q)/q.r);
+$("ct").textContent=a.length+" ta variant topildi";$("gr").innerHTML=a.map(card).join("")||"<p>Mos variant yo'q — filtrlarni yumshating.</p>"}
+function tg(i){const k=CMP.indexOf(i);if(k>-1)CMP.splice(k,1);else{if(CMP.length>=3){alert("Ko'pi bilan 3 ta mashina taqqoslanadi");return}CMP.push(i)}$("cc").textContent=CMP.length;list();cmp()}
+function mon(P,t,a,n){const L=P*.7;if(t=="b"){const r=a/1200;return L*r/(1-Math.pow(1+r,-n))}return (L+L*a/100*n/12)/n}
+function cmp(){if(CMP.length<2){$("ct2").innerHTML="<p>Kamida 2 ta mashina tanlang.</p>";return}const a=CMP.map(i=>C[i]);
+const rows=[["Holati",x=>x.st],["Narx",x=>pr(x)+"<br>"+prz(x)],["CLTC",x=>x.r+" km"],["Real yoz / qish",x=>real(x).join(" / ")+" km"],["Batareya",x=>x.k+" kVt·soat "+x.c],["Kuzov",x=>x.b],["Kafolat",x=>x.ow?x.w:"Rasmiy yo'q"],["Moliyalashtirish",x=>x.f.split("").map(k=>FN[k]).join(", ")],
+["Oylik: bank 23% (annuitet)",x=>Z(mon(mid(x)*R(),"b",23,36))],["Oylik: nasiya 15,9% ustama",x=>Z(mon(mid(x)*R(),"n",15.9,36))],["",x=>`<button onclick="tg(${x.id})">Olib tashlash</button>`]];
+$("ct2").innerHTML="<table><tr><th></th>"+a.map(x=>"<th>"+x.n+"</th>").join("")+"</tr>"+rows.map(r=>"<tr><td><b>"+r[0]+"</b></td>"+a.map(x=>"<td>"+r[1](x)+"</td>").join("")+"</tr>").join("")+"</table>"}
+function bt(el,arr,cur,fn,lab){$(el).innerHTML=arr.map(v=>`<button data-x="${v}" class="${v==cur?"on":""}">${lab(v)}</button>`).join("");$(el).onclick=e=>{const b=e.target.closest("button");if(!b)return;const v=b.dataset.x;fn(v);[...$(el).children].forEach(c=>c.classList.toggle("on",c.dataset.x==v));calc()}}
+function toCalc(i){$("car").value=i;load();show("calc")}
+function load(){const v=$("car").value;if(v==="m")return;const x=C[+v];$("cp").value=Math.round(mid(x));const bu=x.s=="bu";$("vg").value=bu?1892000:2508000;$("xn").checked=bu;
+if(x.f.includes("z")){FT="z"}else if(FT=="z"){FT="b"}bt("ft",["z","b","n"],FT,v=>{FT=v;setA()},k=>FN[k]);setA();calc()}
+function setA(){$("aw").style.display=FT=="z"?"none":"";$("al").textContent=FT=="b"?"Yillik foiz stavkasi, % (11–26%)":"Yillik ustama, % (masalan 15,9)";if(FT=="b"&&+$("ar").value<11)$("ar").value=23;if(FT=="n")$("ar").value=15.9;calc()}
+function calc(){const P=(+$("cp").value||0)*R();let D=DM=="p"?P*DP/100:(+$("ds").value||0);D=Math.min(D,P);const L=P-D,n=TM,a=+$("ar").value||0;let m;
+if(FT=="z")m=L/n;else if(FT=="b"){const r=a/1200;m=r?L*r/(1-Math.pow(1+r,-n)):L/n}else m=(L+L*a/100*n/12)/n;
+const pay=m*n,ov=pay-L;let ex=0;if($("xg").checked)ex+=+$("vg").value;if($("xo").checked)ex+=+$("vo").value;if($("xk").checked)ex+=P*(+$("vk").value)/100;if($("xn").checked)ex+=+$("vn").value;
+const up=D+ex,tot=D+pay+ex,r=R(),d=v=>`${Z(v)}<br><span class="mu">${U(v/r)}</span>`;
+$("rs").innerHTML=`<div>Avtomobil narxi<b>${d(P)}</b></div><div>Qo'lda kerak jami boshlang'ich pul<b>${d(up)}</b></div><div>Qoldiq qarz<b>${d(L)}</b></div><div>Oylik to'lov (${n} oy)<b>${d(m)}</b></div><div>Jami to'lanadigan summa<b>${d(tot)}</b></div><div>Ortiqcha to'lov (ustama/foiz)<b>${d(ov)}</b></div>`;
+let nt="";const v=$("car").value,x=v!=="m"?C[+v]:null;
+if(FT=="z"){if(x&&!x.f.includes("z"))nt="⚠ Bu model uchun rasmiy 0% dastur topilmadi (dekabr 2026). ";if(x&&x.n.includes("e2"))nt+="BYD e2 (Ipoteka Bank): 25%→12 oy, 50%→24 oy, 60%→30 oy. ";if(x&&x.n.includes("EX2"))nt+="Geely EX2 (ApexBank): 25–70% boshlang'ich, 12–60 oy. "}
+if(FT=="n")nt+="Ustama butun muddat davomida dastlabki qarzdan hisoblanadi (BYD/Taiba: 15,9%/yil, 30%+, 48 oygacha). ";
+$("rn").textContent=nt+"Hisob taxminiy; yakuniy shartlarni bank/salon shartnomasida tekshiring."}
+function show(v){["kat","cmp","calc","info"].forEach(s=>$(s).classList.toggle("h",s!=v));[...$("nv").children].forEach(b=>b.classList.toggle("on",b.dataset.v==v));if(v=="cmp")cmp();window.scrollTo(0,0)}
+$("nv").onclick=e=>{const b=e.target.closest("button");if(b)show(b.dataset.v)};
+$("tb").onclick=e=>{const b=e.target.closest("button");if(b&&b.dataset.s){S=b.dataset.s;[...$("tb").children].forEach(c=>c.classList.toggle("on",c==b));list()}};
+["pm","rg","bd","so","f0","fw"].forEach(i=>{$(i).oninput=list;$(i).onchange=list});
+$("car").innerHTML=C.map(x=>`<option value="${x.id}">${x.n} — ${x.s=="bu"?"B/U":"Yangi"}</option>`).join("")+`<option value="m">Narxni qo'lda kiritish</option>`;
+$("car").onchange=load;$("car").value=1;
+bt("dp",[15,20,25,30,40,50,60],DP,v=>{DP=+v;DM="p";$("ds").value=""},v=>v+"%");
+bt("tm",[12,18,24,30,36,48,60],TM,v=>TM=+v,v=>v+" oy");
+$("ds").oninput=()=>{DM=$("ds").value?"s":"p";calc()};
+["cp","rt","ar","vg","vo","vk","vn","xg","xo","xk","xn"].forEach(i=>{$(i).oninput=calc;$(i).onchange=calc});
+list();load();
+</script></body></html>
